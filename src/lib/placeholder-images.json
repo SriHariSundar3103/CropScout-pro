@@ -1,0 +1,101 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "sentinel-image-dashboard",
+      "description": "A high-resolution multispectral satellite image of farmland in India, optimized for web and showing various data overlays.",
+      "imageUrl": "https://i.imgur.com/g0SgC5s.jpeg",
+      "imageHint": "india farmland aerial"
+    },
+    {
+      "id": "user-avatar",
+      "description": "A placeholder avatar for the user.",
+      "imageUrl": "https://picsum.photos/seed/avatar1/40/40",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "soil-map",
+      "description": "A map showing different soil types.",
+      "imageUrl": "https://picsum.photos/seed/map1/600/400",
+      "imageHint": "map soil"
+    },
+    {
+      "id": "india-map",
+      "description": "A stylized map of India showing states and regions.",
+      "imageUrl": "https://picsum.photos/seed/indiamap/800/450",
+      "imageHint": "india map"
+    },
+    {
+      "id": "crop-suggestion-1",
+      "description": "Image of paddy crop",
+      "imageUrl": "https://picsum.photos/seed/paddy/400/300",
+      "imageHint": "paddy field"
+    },
+    {
+      "id": "crop-suggestion-2",
+      "description": "Image of sugarcane crop",
+      "imageUrl": "https://picsum.photos/seed/sugarcane/400/300",
+      "imageHint": "sugarcane field"
+    },
+    {
+      "id": "crop-suggestion-3",
+      "description": "Image of cotton crop",
+      "imageUrl": "https://picsum.photos/seed/cotton/400/300",
+      "imageHint": "cotton plant"
+    },
+    {
+      "id": "crop-suggestion-4",
+      "description": "Image of Maize crop",
+      "imageUrl": "https://picsum.photos/seed/maize/400/300",
+      "imageHint": "maize field"
+    },
+    {
+      "id": "crop-suggestion-5",
+      "description": "Image of Groundnut crop",
+      "imageUrl": "https://picsum.photos/seed/groundnut/400/300",
+      "imageHint": "groundnut plant"
+    },
+    {
+      "id": "crop-suggestion-6",
+      "description": "Image of Banana crop",
+      "imageUrl": "https://picsum.photos/seed/banana/400/300",
+      "imageHint": "banana plantation"
+    },
+    {
+      "id": "crop-suggestion-7",
+      "description": "Image of Turmeric crop",
+      "imageUrl": "https://picsum.photos/seed/turmeric/400/300",
+      "imageHint": "turmeric plant"
+    },
+    {
+      "id": "analysis-result",
+      "description": "A chart showing analysis results.",
+      "imageUrl": "https://picsum.photos/seed/analysis/600/200",
+      "imageHint": "chart graph"
+    },
+    {
+      "id": "login-background",
+      "description": "A lush green field under a clear blue sky, to be used as a login screen background.",
+      "imageUrl": "https://picsum.photos/seed/loginbg/1920/1080",
+      "imageHint": "green field"
+    },
+    {
+      "id": "heat-map",
+      "description": "A heat map of India.",
+      "imageUrl": "https://picsum.photos/seed/heatmap/400/400",
+      "imageHint": "heat map"
+    },
+    {
+      "id": "thermal-map",
+      "description": "A thermal map of India.",
+      "imageUrl": "https://picsum.photos/seed/thermalmap/400/400",
+      "imageHint": "thermal map"
+    },
+    {
+      "id": "cold-map",
+      "description": "A cold map of India.",
+      "imageUrl": "https://picsum.photos/seed/coldmap/400/400",
+      "imageHint": "cold map"
+    }
+  ]
+}

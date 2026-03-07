@@ -1,0 +1,38 @@
+
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/crop-outcome-forecasting.ts';
+import '@/ai/flows/pest-disease-prediction.ts';
+import '@/ai/flows/voice-agent-flow.ts';
+import '@/ai/flows/image-analysis-flow.ts';
+import '@/ai/flows/diagnose-plant-flow.ts';
+import '@/ai/flows/live-video-analysis-flow.ts';
+import '@/ai/flows/location-analysis-flow.ts';
+import '@/ai/flows/crop-details-flow.ts';
+import '@/ai/flows/seasonal-disease-flow.ts';
+import '@/ai/flows/disease-solution-flow.ts';
+import '@/ai/flows/remedy-details-flow.ts';
+import '@/ai/flows/crop-timeline-flow.ts';
+import '@/ai/flows/pesticide-suggestion-flow.ts';
+import '@/ai/flows/crop-suggestion-by-soil-flow.ts';
+import '@/ai/flows/monthly-info-flow.ts';
+import '@/ai/flows/natural-remedy-suggestion-flow.ts';
+import '@/ai/flows/soil-condition-flow.ts';
+import '@/ai/flows/crop-recommendation-flow.ts';
+import '@/ai/flows/crop-news-flow.ts';
+import '@/ai/flows/characteristic-report-flow.ts';
+import '@/ai/flows/market-finder-flow.ts';
+import '@/ai/flows/disorder-report-flow.ts';
+import '@/ai/flows/yearly-crop-calendar-flow.ts';
+import '@/ai/flows/soil-gas-analysis-flow.ts';
+import '@/ai/flows/sensor-data-flow.ts';
+import '@/ai/flows/water-level-flow.ts';
+import '@/ai/flows/environmental-data-flow.ts';
+import '@/ai/flows/farm-report-flow.ts';
+import '@/ai/flows/crop-ndvi-analysis-flow.ts';
+import '@/ai/flows/crop-rotation-flow.ts';
+import '@/ai/flows/geocode-flow.ts';
+import '@/ai/flows/historical-area-analysis-flow.ts';
+import '@/ai/flows/crop-price-analysis-flow.ts';
+import '@/ai/flows/mixed-crop-suggestion-flow.ts';
